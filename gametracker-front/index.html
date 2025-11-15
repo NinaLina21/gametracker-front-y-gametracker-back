@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width,initial-scale=1"/>
+  <title>GameTracker • Angelina</title>
+  <link rel="stylesheet" href="assets/css/styles.css"/>
+ </head>
+ <body>
+  <header class="header">
+    <h1>GameTracker</h1>
+    <p class="subtitle">Controla tus juegos: por jugar, jugando y jugados</p>
+  </header>
+
+  <main class="container">
+    <section class="controls">
+      <input id="search" placeholder="Buscar título" />
+      <select id="filterStatus">
+        <option value="">Todos</option>
+        <option value="to-play">Por jugar</option>
+        <option value="playing">Jugando</option>
+        <option value="played">Jugado</option>
+      </select>
+      <button id="btnRefresh">Actualizar lista</button>
+      <button id="btnNew">Agregar juego</button>
+    </section>
+
+    <section id="gamesList" class="games-list"></section>
+  </main>
+
+  <!-- Modal simple para crear/editar -->
+  <dialog id="gameModal">
+    <form method="dialog" id="gameForm">
+      <h3 id="modalTitle">Nuevo juego</h3>
+      <input type="hidden" id="gameId"/>
+      <label>Título<input id="title" required/></label>
+      <label>Plataforma<input id="platform"/></label>
+      <label>Estado
+        <select id="status">
+          <option value="to-play">Por jugar</option>
+          <option value="playing">Jugando</option>
+          <option value="played">Jugado</option>
+        </select>
+      </label>
+      <label>Progreso<input id="progress" type="number" min="0" max="100" value="0"/></label>
+      <label>Notas<textarea id="notes"></textarea></label> 
+      <label>Imagen (URL)<input id="imageUrl" placeholder="https://..."/></label>
+      <menu> 
+        <button id="saveBtn" type="submit">Guardar</button> 
+        <button id="cancelBtn" type="button">Cancelar</button> 
+      </menu> 
+    </form> 
+  </dialog> 
+
+  <div id="toast" class="toast" hidden></div>
+  <script src="assets/js/app.js"></script>
+ </body>
+ </html>

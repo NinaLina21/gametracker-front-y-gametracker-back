@@ -1,0 +1,31 @@
+:root{ 
+  --bg: #0b0711; 
+  --card: #130826; 
+  --violet-1: #efe6ff; 
+  --violet-2: #cdb4ff; 
+  --accent: linear-gradient(135deg,#d6bbff,#7c3aed); 
+  --text: #f7f1ff; 
+} 
+*{box-sizing:border-box} 
+body{margin:0; font-family:Inter,system-ui; background:linear-gradient(180deg,#07020a,#0b0711); color:var(--text);} 
+.header{padding:1.2rem;text-align:center} 
+.container{width:min(1000px,94%);margin:0 auto;padding:1rem} 
+.controls{display:flex;gap:.6rem;justify-content:flex-end;margin-bottom:1rem} 
+button{padding:.5rem .8rem;border-radius:8px;border:0;background:var(--violet-2);color:#120427;cursor:pointer} 
+.controls input,.controls select{padding:.5rem .6rem;border-radius:8px;border:1px solid rgba(255,255,255,.12);background:#0b0711;color:var(--text)}
+.games-list{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:1rem} 
+.card{background:linear-gradient(180deg,rgba(255,255,255,.02),transparent);padding:1rem;border-radius:12px;border:1px solid rgba(255,255,255,.04)} 
+.card img.cover{width:100%;height:auto;border-radius:10px;margin-bottom:.6rem;object-fit:cover;max-height:180px}
+.card .cover.ph{width:100%;height:140px;border-radius:10px;margin-bottom:.6rem;display:flex;align-items:center;justify-content:center;background:linear-gradient(180deg,rgba(255,255,255,.06),rgba(255,255,255,.02));color:rgba(255,255,255,.7)}
+.card h4{margin:.2rem 0} 
+.meta{color:rgba(255,255,255,.7);font-size:.9rem} 
+.progress{height:8px;background:rgba(255,255,255,.06);border-radius:999px;margin-top:.5rem;overflow:hidden} 
+.progress > div{height:100%;background:linear-gradient(90deg,#cdb4ff,#7c3aed);width:0;transition:width .6s} 
+.dialog-form label{display:block;margin:.5rem 0} 
+dialog{border-radius:12px;padding:1rem;background:#0b0711;color:var(--text);border:1px solid rgba(255,255,255,.04)} 
+dialog::backdrop{background:rgba(0,0,0,.4)}
+.badge{display:inline-block;padding:.2rem .5rem;border-radius:999px;font-size:.8rem;margin-right:.4rem}
+.badge.to-play{background:#2a1a4d;color:#cdb4ff}
+.badge.playing{background:#1d284d;color:#b0d2ff}
+.badge.played{background:#163c2a;color:#b8f3d6}
+.toast{position:fixed;left:50%;transform:translateX(-50%);bottom:24px;background:#130826;color:var(--text);border:1px solid rgba(255,255,255,.08);padding:.6rem .9rem;border-radius:10px;box-shadow:0 6px 24px rgba(0,0,0,.3);z-index:1000}
